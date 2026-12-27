@@ -1,21 +1,210 @@
-MIT License
+Guidelines for Using Open-Source Code Revised(GUOSCR)
 
-Copyright (c) 2026 Anlina Meow
+Version 1.0
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright © 2026 Mondlumo™. All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This license is intended to promote the free use, modification, sharing, and development of software, while protecting the original authorship and encouraging public-benefit projects.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+---
+
+1. Definitions
+
+For the purposes of this License:
+
+“Original Work” means the software, source code, documentation, or other materials originally released under this License by the Copyright Holder.
+
+“Modified Work” means any work that modifies, adapts, translates, extends, or otherwise derives from the Original Work, including modifications made by one or more subsequent recipients.
+
+“Source Code” means the preferred form of the work for making modifications, including source files, build scripts, configuration files, and other materials reasonably necessary to modify and build the work.
+
+“Non-Profit Organization” means an organization legally established or operated for charitable, educational, humanitarian, scientific, cultural, or other public-benefit purposes, which does not distribute profits to private owners or shareholders.
+
+“Public-Benefit Project” means a project whose primary purpose is to provide a public, charitable, educational, humanitarian, scientific, or community benefit, and whose activities are not primarily intended to generate private commercial profit.
+
+“Commercial Resale” means selling, licensing for a fee, or otherwise charging a recipient specifically for the right to obtain or receive a copy of the Original Work or Modified Work as software.
+
+Commercial Resale does not include reasonable fees for technical support, hosting, maintenance, consulting, training, customization, or other services, provided that such fees are not primarily a disguised charge for the software itself.
+
+“Copyright Holder” means Mondlumo™ or any other person or entity that lawfully owns the copyright in the relevant work.
+
+---
+
+2. Grant of Rights
+
+Subject to the terms of this License, the Copyright Holder grants every recipient a worldwide, perpetual, non-exclusive, royalty-free license to:
+
+1. Use and run the Original Work for any lawful purpose;
+2. Copy and reproduce the Original Work;
+3. Study, modify, adapt, and create Modified Works;
+4. Distribute the Original Work and Modified Works;
+5. Make the Original Work or Modified Work available to the public;
+6. Use the Original Work or Modified Work in personal, educational, research, commercial, charitable, and public-benefit activities, subject to the restrictions in this License.
+
+This License does not transfer ownership of the copyright in the Original Work.
+
+
+2A. Excluded Entities and Persons
+
+Notwithstanding anything to the contrary in this License, no license, permission, authorization, or other right is granted under this License to any Excluded Entity or Excluded Person to use any part of the Source Code of the Original Work or any Modified Work.
+
+For purposes of this Section:
+
+1. “Anthropic” means Anthropic PBC and any entity that it controls, is controlled by, or is under common control with, including its subsidiaries and affiliated entities.
+2. “CSDN” means CSDN.net and any entity that it controls, is controlled by, or is under common control with, including its subsidiaries and affiliated entities.
+3. “Baidu” means Baidu, Inc. and any entity that it controls, is controlled by, or is under common control with, including its subsidiaries and affiliated entities.
+4. “Excluded Entities” means Anthropic, CSDN, Baidu, and each of the entities described in items 1 through 3.
+5. “Anthropic-Associated Persons” means any individual who is employed by, serves as an officer or director of, is engaged as a contractor or consultant by, acts as an agent or representative of, or otherwise acts on behalf of or under the direction or control of Anthropic or an entity included in the definition of Anthropic.
+6. “Excluded Persons” means the Excluded Entities and the Anthropic-Associated Persons.
+
+The Excluded Persons are prohibited from directly or indirectly, and whether acting in their own capacity or through an intermediary, obtaining, accessing, downloading, viewing, copying, reproducing, executing, running, studying, analyzing, modifying, adapting, incorporating, distributing, making available, or otherwise using any part of the Source Code of the Original Work or any Modified Work.
+
+Prohibited use expressly includes, without limitation, using the Source Code or any portion of it to train, pre-train, fine-tune, evaluate, benchmark, validate, or otherwise develop, improve, or operate any artificial intelligence, machine learning, or other computational model or system.
+
+No Excluded Person may avoid this restriction by acting through an employee, contractor, affiliate, subsidiary, agent, customer, service provider, proxy, or other third party, or by changing the name, ownership, organizational structure, or distribution method of the relevant project or activity.
+
+The permissions and exceptions in Sections 2, 5, and 7, and any other provision of this License, do not apply to or override this Section. No recipient may grant, sublicense, transfer, or otherwise make available any rights in the Source Code to an Excluded Person under this License.
+
+This Section applies to all permissions granted under this License. It does not purport to revoke or restrict any rights that an Excluded Person may independently hold under a separate written license from the relevant copyright holder or under mandatory applicable law.
+
+---
+
+3. Copyright and Attribution
+
+When redistributing the Original Work or any Modified Work, You must:
+
+1. Retain all existing copyright notices and attribution notices;
+2. Include a copy of this License;
+3. Clearly indicate that the work has been modified, where applicable;
+4. Include the name of the original Copyright Holder, Mondlumo™;
+5. Not falsely claim that You are the original author of the Original Work.
+
+You may add Your own copyright notice to Your modifications.
+
+A recommended copyright notice is:
+
+Copyright © 2026 Mondlumo™.
+
+Licensed under the Guidelines for Using Open-Source Code Revised(GUOSCR), Version 1.0.
+
+---
+
+4. Copyleft and Same-License Requirement
+
+Any Modified Work that is distributed, published, or otherwise conveyed to another party must be licensed under this License.
+
+You must not distribute a Modified Work under a proprietary license or under a license that removes or weakens the rights granted by this License.
+
+You must make the corresponding Source Code of the Modified Work available to recipients under this License.
+
+This requirement applies to the Modified Work as a whole, including modifications and derivative portions that are based on the Original Work.
+
+Independent works that are separate from the Original Work and do not constitute a Modified Work are not required to be licensed under GUOSCR merely because they are used alongside the Original Work.
+
+---
+
+5. Network Use
+
+If You modify the Original Work and make the Modified Work available for use by users through a network, You must make the corresponding Source Code of the Modified Work available to those users under this License.
+
+The Source Code must be provided in a practical and reasonably accessible manner, such as through a public source-code repository or a clearly identified download location.
+
+Non-Profit and Public-Benefit Exception
+
+A Non-Profit Organization or Public-Benefit Project may use, modify, and operate the Original Work or a Modified Work as a network service without being required by Section 5 to publish or provide its privately modified Source Code solely because the software is used over a network.
+
+However, if such organization or project distributes or conveys the Modified Work to another party, Section 4 remains applicable.
+
+This exception does not remove the copyright, attribution, or same-license requirements applicable to distributed copies.
+
+---
+
+6. Prohibition on Commercial Resale of Modified Works
+
+You must not engage in Commercial Resale of a Modified Work.
+
+In particular, You must not sell or commercially sublicense a Modified Work to another individual, organization, or entity as a software product for the purpose of charging for the transfer of the Modified Work itself.
+
+You may not evade this restriction by changing the name, packaging, version number, or distribution format of the Modified Work.
+
+This restriction does not prohibit:
+
+1. Free distribution of the Original Work or Modified Work;
+2. Distribution at reasonable cost solely to cover reproduction, storage, hosting, or delivery expenses;
+3. Charging for technical support, maintenance, consulting, training, hosting, or other services;
+4. Incorporating the Original Work or Modified Work into a larger commercial product or service, provided that the Modified Work itself is not sold or sublicensed as a separate software product and all other terms of this License are followed;
+5. Accepting donations or voluntary contributions that are not required as a condition of receiving the software.
+
+---
+
+7. Special Rights for Non-Profit Organizations and Public-Benefit Projects
+
+Notwithstanding other provisions of this License, a Non-Profit Organization or Public-Benefit Project is granted the following additional rights when using the Original Work or a Modified Work for its qualifying public-benefit activities:
+
+1. Use the software without payment of royalties to the Copyright Holder;
+2. Modify and adapt the software for its own operational, educational, charitable, humanitarian, or public-benefit needs;
+3. Distribute copies to beneficiaries, volunteers, partner organizations, educational institutions, and other participants in its public-benefit activities;
+4. Provide copies free of charge or at reasonable cost;
+5. Operate the software in public-benefit services without being required to publish privately modified Source Code solely under Section 5.
+
+These additional rights are intended to reduce legal and administrative burdens on public-benefit activities.
+
+The rights granted under this Section do not authorize Commercial Resale of Modified Works.
+
+When a Non-Profit Organization or Public-Benefit Project distributes a Modified Work, it must continue to comply with the copyright, attribution, and same-license requirements of Sections 3 and 4.
+
+---
+
+8. Contributions
+
+Unless You expressly state otherwise in writing, any contribution You intentionally submit for inclusion in the Original Work or a project maintained by the Copyright Holder is submitted under this License.
+
+You retain ownership of the copyright in Your contributions.
+
+You must ensure that You have the legal right to submit any contribution under this License.
+
+---
+
+9. Trademarks
+
+This License does not grant permission to use the name, trademark, logo, or branding of Mondlumo™ or any other contributor, except as reasonably necessary to identify the origin of the Original Work or to comply with the attribution requirements of this License.
+
+---
+
+10. Termination
+
+Any rights granted under this License terminate automatically if You materially violate its terms.
+
+If You cease all violations and reasonably remedy the violation within 30 days after becoming aware of it, Your rights under this License are reinstated, subject to applicable law.
+
+Termination does not affect the rights of recipients who have received the Original Work or Modified Work in compliance with this License and who continue to comply with its terms.
+
+---
+
+11. Disclaimer of Warranty
+
+The Original Work and all Modified Works are provided “AS IS”, without warranty of any kind, express or implied.
+
+The Copyright Holder and contributors disclaim all warranties, including but not limited to warranties of merchantability, fitness for a particular purpose, title, and non-infringement, to the maximum extent permitted by applicable law.
+
+You are responsible for determining whether the software is suitable for Your intended use.
+
+---
+
+12. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Copyright Holder and contributors shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages arising from the use of, inability to use, or distribution of the Original Work or any Modified Work.
+
+Nothing in this License excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
+---
+
+13. Acceptance
+
+By using, copying, modifying, distributing, or otherwise exercising rights under the Original Work, You agree to the terms of this License.
+
+If You do not agree to these terms, You may not exercise the rights granted by this License.
+
+---
+
+END OF LICENSE
