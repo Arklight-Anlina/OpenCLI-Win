@@ -1,0 +1,51 @@
+# demo.ocl — OpenCLI Flow quick tour
+# Run from the repository root:
+#   build\ocl.exe --color always examples/demo.ocl alpha beta
+# Every argument after the script name is available as $1, $2, ... ($# is the count).
+
+# `let $name = pipeline` captures stdout with trailing newlines trimmed.
+let $who = echo Flow
+when test -n "$1" {
+    let $who = echo "$1"
+}
+echo "Hello, $who — welcome to OpenCLI!"
+echo "Script: $0 | arguments: $#"
+
+# `|>` is the visual Flow pipe and behaves exactly like `|`.
+let $words = echo "Flow C++ Markdown JSON Windows" |> sort
+for $word in $words {
+    echo "  • $word"
+}
+
+# Loops over explicit words, with break and continue.
+echo "Countdown with a skip:"
+for $n in 1 2 3 4 5 {
+    when test $n -eq 3 { continue }
+    when test $n -eq 5 { break }
+    echo "  step $n"
+}
+
+# A condition can be a whole pipeline; `when` tests its exit status.
+when echo "OpenCLI" | grep -q CLI {
+    echo "Pipeline conditions work (grep -q returned 0)."
+}
+
+# Positional arguments are looped over like any other expanded word list.
+when test $# -gt 0 {
+    echo "Arguments received:"
+    for $arg in $@ {
+        echo "  -> $arg"
+    }
+} else {
+    echo "No extra arguments supplied; try: ocl examples/demo.ocl alpha beta"
+}
+
+# JSON: validate, colour in a terminal, and capture compact text in a variable.
+let $meta = echo '{"project":"OpenCLI","version":"1.0.0","flow":true,"builtins":48}' |> /json -c
+echo "Captured JSON: $meta"
+echo '{"project":"OpenCLI","features":["Flow syntax","Markdown","JSON","themes"],"stable":true}' |> /json
+
+# Markdown: render the guide that sits next to this script.
+let $here = dirname $0
+echo ""
+md --width 86 "$here/flow-guide.md"

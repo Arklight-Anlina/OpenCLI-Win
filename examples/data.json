@@ -1,0 +1,16 @@
+{
+  "project": "OpenCLI",
+  "version": "1.0.0",
+  "flow": true,
+  "tags": ["Flow", "Markdown", "JSON", "colour", "Windows"],
+  "stats": {
+    "builtins": 48,
+    "themes": 3,
+    "tests": 42
+  },
+  "maintainer": {
+    "name": "OpenCLI contributors",
+    "message": "你好，世界！"
+  },
+  "release": null
+}

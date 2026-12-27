@@ -1,0 +1,72 @@
+# file_report.ocl — safe filesystem sandbox tour
+# Creates a throw-away directory under %TEMP%, fills it with a few files,
+# inspects them with builtins, then removes the directory again.
+# Run:  build\ocl.exe --color never examples/file_report.ocl
+
+when test -z "$TEMP" {
+    echo "TEMP is not set; cannot create the sandbox."
+    exit 0
+}
+
+# $$ is the process id, making the sandbox name unique.
+let $base = echo "$TEMP/ocl_flow_demo_$$"
+let $logs = echo "$base/logs"
+
+echo "Sandbox: $base"
+mkdir -p "$logs"
+
+echo "first line" > "$base/notes.txt"
+echo "Flow writes files with > and >>" >> "$base/notes.txt"
+echo "third line: quoted variable values work" >> "$base/notes.txt"
+echo "warning: disk almost full" > "$logs/app.log"
+echo "info: all good" >> "$logs/app.log"
+touch "$base/empty.txt"
+
+echo ""
+echo "== stat =="
+stat "$base/notes.txt"
+
+echo ""
+echo "== tree =="
+tree "$base"
+
+echo ""
+echo "== wc -lwc =="
+wc -lwc "$base/notes.txt"
+
+echo ""
+echo "== cat -n =="
+cat -n "$base/notes.txt"
+
+echo ""
+echo "== head -n 1 =="
+head -n 1 "$base/notes.txt"
+
+echo ""
+echo "== tail -n 1 =="
+tail -n 1 "$base/notes.txt"
+
+echo ""
+echo "== grep -n =="
+grep -n "Flow" "$base/notes.txt"
+
+echo ""
+echo "== find -type f -name *.log =="
+find "$base" -type f -name "*.log"
+
+echo ""
+echo "== sort |> uniq -c =="
+echo "beta" > "$base/words.txt"
+echo "alpha" >> "$base/words.txt"
+echo "beta" >> "$base/words.txt"
+sort "$base/words.txt" |> uniq -c
+
+echo ""
+echo "== cleanup =="
+rm -rf "$base"
+when test -d "$base" {
+    echo "cleanup failed"
+    exit 1
+} else {
+    echo "Sandbox removed."
+}

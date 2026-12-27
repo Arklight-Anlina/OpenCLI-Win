@@ -1,0 +1,21 @@
+# showcase.ocl — Markdown + JSON rendering showcase
+# Run from the repository root:
+#   build\ocl.exe --color always examples/showcase.ocl
+# Switch the colour palette with:  ... --theme ember examples/showcase.ocl
+
+let $here = dirname $0
+
+echo "JSON (pretty + coloured)"
+echo "─────────────────────────"
+/json "$here/data.json"
+echo ""
+
+echo "JSON captured compactly in a variable"
+echo "──────────────────────────────────────"
+let $mini = echo '{"name":"OpenCLI","flow":true,"items":[1,2,3]}' |> /json -c
+echo "$mini"
+echo ""
+
+echo "Markdown (rendered at width 88)"
+echo "───────────────────────────────"
+md --width 88 "$here/flow-guide.md"
